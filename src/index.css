@@ -1,0 +1,57 @@
+:root {
+  --text: #1a1a1a;
+  --text-muted: #555;
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #d8dde5;
+  --accent: #1f6feb;
+  --accent-hover: #1657c2;
+  --danger: #b1290f;
+  --success: #117a3d;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Heebo', 'Arial Hebrew', Arial, sans-serif;
+  font-size: 16px;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  direction: rtl;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 12px;
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 8px;
+}

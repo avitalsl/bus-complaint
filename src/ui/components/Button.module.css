@@ -1,0 +1,52 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 500;
+  transition: background 0.12s ease;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.secondary:hover {
+  background: #eef1f6;
+}
+
+.ghost {
+  background: transparent;
+  color: var(--accent);
+  border-color: transparent;
+}
+
+.ghost:hover {
+  background: rgba(31, 111, 235, 0.08);
+}
+
+.large {
+  font-size: 18px;
+  padding: 14px 24px;
+}
+
+.block {
+  width: 100%;
+}

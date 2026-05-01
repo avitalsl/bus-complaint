@@ -1,0 +1,11 @@
+.shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+@media (max-width: 600px) {
+  .shell {
+    padding: 16px 14px 40px;
+  }
+}
